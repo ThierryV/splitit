@@ -1,0 +1,5 @@
+# Seule l'app est publique ; le serveur et ses réglages restent sur ce PC.
+apps-script/
+deploy.sh
+LISEZMOI.md
+_*
